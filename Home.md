@@ -72,4 +72,4 @@ The GATK pipeline involves realigning and recalibrating the bam files generated 
 
 Variants known as indels are notoriously difficult to identify with parallel sequencing because of the shortness of the reads, realignment with GATK improves this somewhat by realigning around known indels for example this <a href="https://raw.githubusercontent.com/mozack/abra/master/misc/example.png">alignment</a> is massively improved by realignment.  Recalibration can also improve the confidence in variant calls because of it removes <a href="http://cdn.vanillaforums.com/gatk.vanillaforums.com/FileUpload/16/257337235569ff4ea8f4a05e803b8c.png">technical variations in dinucleotides</a>
 
-We routinely call the variants the GATK haplotype caller tools.   This is a sophisticated piece of software which identifies so called active regions and uses a  
+We routinely call the variants the GATK haplotype caller tools.   This is a sophisticated piece of software which identifies so called active regions and uses a combination of graph theory and hidden markov modelling to improve variant calling
