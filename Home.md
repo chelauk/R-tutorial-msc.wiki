@@ -76,3 +76,6 @@ Variants known as indels are notoriously difficult to identify with parallel seq
 
 We routinely call the variants the GATK haplotype caller tools.   This is a sophisticated piece of software which identifies so called active regions and uses a combination of graph theory and hidden markov modelling to improve variant calling
 ![haplotypecaller](http://cdn.vanillaforums.com/gatk.vanillaforums.com/FileUpload/cf/d2aa18df0a32463bfae7ef5eda101c.png)
+
+
+So following alignment, realignment, recalibration and variant calling we are left with a [vcf file](http://samtools.github.io/hts-specs/VCFv4.2.pdf)
