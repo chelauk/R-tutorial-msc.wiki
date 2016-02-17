@@ -85,5 +85,12 @@ Essentially the vcf file is a list of variants, their positions ordered by chrom
 
 ## Bioconductor in R (Practical Session)
 
-R is an environment for running software, particularly statistical packages and is also a computer language.  For this practical we will use RStudio and **Bioconductor** which is  repository of statistical packages
+R is an environment for running software, particularly statistical packages and is also a computer language.  For this practical we will use RStudio and **Bioconductor** which is  repository of statistical packages.  In this practical we will annotate the variants in our VCF file.  So far all the VCF file provides is:
+* location
+* change
+* quality score
+* genotype
 
+### Installing the libraries
+
+Set the source and install the 
