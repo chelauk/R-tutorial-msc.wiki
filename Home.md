@@ -94,4 +94,6 @@ R is an environment for running software, particularly statistical packages and 
 Annotating the vcf file will tell us which genes (if any) the changes happen and also predict what the effect of the change might be.
 ### Installing the libraries
 
-Set the source and install the 
+Set the source and install the variant annotation package
+`source("http://www.bioconductor.org/biocLite.R)
+biocLite("VariantAnnotation")`
