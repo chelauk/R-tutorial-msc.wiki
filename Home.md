@@ -95,6 +95,7 @@ Annotating the vcf file will tell us which genes (if any) the changes happen and
 ### Installing the libraries
 
 Set the source and install the variant annotation package
-`source("http://www.bioconductor.org/biocLite.R)
-
-biocLite("VariantAnnotation")`
+```
+source("http://www.bioconductor.org/biocLite.R)
+biocLite("VariantAnnotation")
+```
