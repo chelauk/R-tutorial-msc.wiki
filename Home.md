@@ -74,7 +74,7 @@ Variants known as indels are notoriously difficult to identify with parallel seq
 ![](http://image.slidesharecdn.com/felicitynewellngsmappingerrorsandqualitycontrol-140715234312-phpapp02/95/felicity-newell-ngs-mapping-errors-and-quality-control-57-638.jpg?cb=1405473675)
  is massively improved by realignment.  Recalibration can also improve the confidence in variant calls because of it removes <a href="http://cdn.vanillaforums.com/gatk.vanillaforums.com/FileUpload/16/257337235569ff4ea8f4a05e803b8c.png">technical variations in dinucleotides</a>
 
-We routinely call the variants the GATK haplotype caller tools.   This is a sophisticated piece of software which identifies so called active regions and uses a combination of graph theory and hidden markov modelling to improve variant calling
+We routinely call the variants the GATK haplotype caller tools.   This is a sophisticated piece of software which identifies so called active regions and uses a combination of graph theory and hidden markov modelling to improve variant calling ![de bruijn](https://www.google.co.uk/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjMhfbZtf7KAhWkNJoKHZ11B04QjRwIBw&url=http%3A%2F%2Fwww.homolog.us%2FTutorials%2Findex.php%3Fp%3D1.4%26s%3D1&psig=AFQjCNHgNLpG41x8ZaTBkeSyANErZubYPQ&ust=1455785398487281)
 ![haplotypecaller](http://cd8ba0b44a15c10065fd-24461f391e20b7336331d5789078af53.r23.cf1.rackcdn.com/gatk.vanillaforums.com/FileUpload/1d/8f3640132b2107d3180a708deb6544.png)
 
 
