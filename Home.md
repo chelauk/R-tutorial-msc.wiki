@@ -80,4 +80,4 @@ We routinely call the variants the GATK haplotype caller tools.   This is a soph
 
 So following alignment, realignment, recalibration and variant calling we are left with a [vcf file](http://samtools.github.io/hts-specs/VCFv4.2.pdf)
 
-Essentially the vcf file is a list of variants, their positions ordered by chromosome and position within the chromosome. Information is about the the genotype of the variant and the quality of the variant is also included
+Essentially the vcf file is a list of variants, their positions ordered by chromosome and position within the chromosome. Information is about the the genotype of the variant and the quality of the variant is also included.  Many of the calls will be know variants which are found in various databases, for example [dbSNP](http://www.ncbi.nlm.nih.gov/books/NBK21088/)
