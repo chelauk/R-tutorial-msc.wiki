@@ -99,3 +99,6 @@ Set the source and install the variant annotation package
 source("http://www.bioconductor.org/biocLite.R)
 biocLite("VariantAnnotation")
 ```
+
+Once they have compiled on your machine they can be loaded with the following command:
+`library(VariantAnnotation)`
