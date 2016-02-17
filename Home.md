@@ -75,7 +75,7 @@ Variants known as indels are notoriously difficult to identify with parallel seq
  is massively improved by realignment.  Recalibration can also improve the confidence in variant calls because of it removes <a href="http://cdn.vanillaforums.com/gatk.vanillaforums.com/FileUpload/16/257337235569ff4ea8f4a05e803b8c.png">technical variations in dinucleotides</a>
 
 We routinely call the variants the GATK haplotype caller tools.   This is a sophisticated piece of software which identifies so called active regions and uses a combination of graph theory and hidden markov modelling to improve variant calling
-![haplotypecaller](http://cdn.vanillaforums.com/gatk.vanillaforums.com/FileUpload/cf/d2aa18df0a32463bfae7ef5eda101c.png)
+![haplotypecaller](http://cd8ba0b44a15c10065fd-24461f391e20b7336331d5789078af53.r23.cf1.rackcdn.com/gatk.vanillaforums.com/FileUpload/1d/8f3640132b2107d3180a708deb6544.png)
 
 
 So following alignment, realignment, recalibration and variant calling we are left with a [vcf file](http://samtools.github.io/hts-specs/VCFv4.2.pdf)
