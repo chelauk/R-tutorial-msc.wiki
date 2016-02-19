@@ -192,11 +192,47 @@ A matrix is a collection of data elements arranged in a two-dimensional rectangu
 ![matrix](http://www.r-tutor.com/sites/default/files/images/r-matrix0x.png)
 
 
+```
+> A = matrix( 
+ c(2, 4, 3, 1, 5, 7), # the data elements 
+  nrow=2,             # number of rows 
+  ncol=3,             # number of columns
+  byrow=TRUE)         # fill by columns       
+> A
+     [,1] [,2] [,3]
+[1,]    2    4    3
+[2,]    1    5    7
+``` 
+
+looking at the matrix you hopefully can see how to get the columns and rows
+eg column 1:
+```
+> a[,1]
+[1] 2 1
+```
+or row 1:
+```
+> a[1,]
+[1] 2 4 3
+```
+or particular element
+```
+> a[2,3]
+[1] 7
+```
+If we assign names to the rows and columns of the matrix, than we can access the elements by names.
+```
+>dimnames(A) = list(c("row1","row2"),c("column1","column2","column3"))
+> A
+     column1 column2 column3
+row1       2       4       3
+row2       1       5       7
+```
+
 
 
 If commands are stored on an external file:
 ```
 >source("https://bioconductor.org/biocLite.R")
 ```
-
 
