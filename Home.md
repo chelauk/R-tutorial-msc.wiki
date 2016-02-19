@@ -291,7 +291,15 @@ yet another way
 > mtcars$am
  [1]  1 1 1 0 0 0 0 0 0 0 0 ...
 ```
-
+slice of dataframe
+```
+> mtcars[c("mpg", "hp")] 
+                   mpg  hp 
+Mazda RX4         21.0 110 
+Mazda RX4 Wag     21.0 110 
+Datsun 710        22.8  93 
+                   ............
+```
 If commands are stored on an external file:
 ```
 >source("https://bioconductor.org/biocLite.R")
