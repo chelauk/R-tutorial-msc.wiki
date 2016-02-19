@@ -134,6 +134,10 @@ variables/objects can be removed:
 ```
 >rm(var)
 ```
+####Data Structures
+
+
+
 If commands are stored on an external file:
 ```
 >source("https://bioconductor.org/biocLite.R")
