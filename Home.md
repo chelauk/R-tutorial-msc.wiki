@@ -248,7 +248,7 @@ lets try with an inbuilt dataframe 'mtcars'
 
 A data frame with 32 observations on 11 variables.
 
->[, 1]	mpg	Miles/(US) gallon
+> [, 1]	mpg	Miles/(US) gallon
 [, 2]	cyl	Number of cylinders
 [, 3]	disp	Displacement (cu.in.)
 [, 4]	hp	Gross horsepower
