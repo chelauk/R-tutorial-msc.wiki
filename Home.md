@@ -82,6 +82,7 @@ So following alignment, realignment, recalibration and variant calling we are le
 
 Essentially the vcf file is a list of variants, their positions ordered by chromosome and position within the chromosome. Information is about the the genotype of the variant and the quality of the variant is also included.  Many of the calls will be know variants which are found in various databases, for example [dbSNP](http://www.ncbi.nlm.nih.gov/books/NBK21088/).  The existence of such databases, particularly those where the SNVs are validated provide the possibility for a tool to improve the variant quality scores.  This is another tool provided by the GATK called variant quality score recalibrator.   Essentially it takes the characteristics of known SNVs and plots them and adjusts their scores and those variants with similar characteristics. ![VQSR](http://cdn.vanillaforums.com/gatk.vanillaforums.com/FileUpload/7a/205c348ce50cb46dd94a8185de25ef.png)
 
+How do we adjust the score so  99% of the variants in my callset that are also in hapmap will be selected?.
 
 ## Bioconductor in R (Practical Session)
 
@@ -353,3 +354,11 @@ vcf.info <- info(my_vcf)
 vcf.data <- data.frame(DP = vcf.info$DP, HaplotypeScore = vcf.info$HaplotypeScore, VQSLOD = vcf.info$VQSLOD)
 ggplot(vcf.info, aes(x = DP)) + geom_bar() + xlim(20,600)
 ```
+We can have a look at VQSLOD. Which is the log odds ratio of being a true variant versus being false under the trained Gaussian mixture model.
+
+[odds ratio](https://en.wikipedia.org/wiki/Odds_ratio)
+
+```
+ggplot(vcf.data, aes(x= VQSLOD, y = ..count.. )) + geom_histogram(fill = "red") + xlim(-6,3)
+```
+
