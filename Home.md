@@ -136,7 +136,15 @@ variables/objects can be removed:
 ```
 ####Data Structures
 
+R is about data analysis so here are the data structures.
 
+*1 is the simple variable representing a single object which we've already seen
+*2 is the vector (or list):
+```
+>my_list <- c(1,2,3,4,9)
+>my_list
+
+```
 
 If commands are stored on an external file:
 ```
