@@ -229,6 +229,21 @@ row1       2       4       3
 row2       1       5       7
 ```
 
+Let's move on to dataframes which are very widely used in R.  They can be regarded as a named list of lists
+e.g:
+
+```
+> n = c(2, 3, 5) 
+> s = c("aa", "bb", "cc") 
+> b = c(TRUE, FALSE, TRUE) 
+> df = data.frame(n, s, b)       # df is a data frame
+> df
+  n  s     b
+1 2 aa  TRUE
+2 3 bb FALSE
+3 5 cc  TRUE
+````
+
 
 
 If commands are stored on an external file:
