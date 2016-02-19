@@ -116,23 +116,23 @@ Basic functions work very easily.  To add two numbers:
 you can store the result as a variable
 
 ```
->var <- 1 + 1
->var
+>variable <- 1 + 1
+>variable
 [2]
 ```
 any variables in your environment can be shown:
 ```
 >ls()
-[1] "var"
+[1] "variable"
 ```
 or 
 ```
 >objects()
-[1] "var"
+[1] "variable"
 ```
 variables/objects can be removed:
 ```
->rm(var)
+>rm(variable)
 ```
 ####Data Structures
 
@@ -155,10 +155,33 @@ or build complicated lists:
 > y
 [1] 1 2 3 4 5 9 0 7 1 2 3 4 5 9
 ```
+R will recycle and manipulate lists to perform complex mathematics.
+So in this case my_list is doubled, then added to y but it is shorter so it is repeated.  Then 1 is added to every number 
 
+```
+> v <- 2*my_list + y + 1
+> v
+>[1]  4  7 10 13 16 28  3 12  8 11 14 23  8 14
+```
 
+Simple stats are very easy:
+``` 
+> mean(v)
+[1] 12.21429
+> var(v)
+[1] 46.7967
+```
+There are many many other list functions, but lets move on to other data structures
 
-
+We can have indexed vectors, which are like dictionaries in other computing languages.
+For example we can show how many fruit we have in a bowl like this:
+```
+> fruit <- c(1,7,20,4)
+> names(fruit) <- c("apples","pears","grapes","oranges")
+>fruit
+ apples   pears  grapes oranges 
+      1       7      20       4 
+```
 If commands are stored on an external file:
 ```
 >source("https://bioconductor.org/biocLite.R")
