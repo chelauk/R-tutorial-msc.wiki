@@ -189,8 +189,7 @@ create a list of 1500 numbers
 > z
 ```
 A matrix is a collection of data elements arranged in a two-dimensional rectangular layout. The following is an example of a matrix with 2 rows and 3 columns.
-
-    ![matrix](http://www.r-tutor.com/sites/default/files/images/r-matrix0x.png)
+![matrix](http://www.r-tutor.com/sites/default/files/images/r-matrix0x.png)
 
 
 
