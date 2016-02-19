@@ -408,3 +408,9 @@ GRanges object with 43009 ranges and 9 metadata columns:
 
 Creates a GRanges object (basically a framework designed for biological sequence data) and we can see those variants that are in which 
 
+to filter those variants that fall in introns:
+
+```
+locations_my_vcf[mcols(locations_my_vcf)$LOCATION == "intron"]
+```
+
