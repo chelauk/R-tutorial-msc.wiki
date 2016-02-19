@@ -138,12 +138,22 @@ variables/objects can be removed:
 
 R is about data analysis so here are the data structures.
 
-* 1 is the simple variable representing a single object which we've already seen
-* 2 is the vector (or list):
+*  The simple variable representing a single object which we've already seen
+*  The vector (or list):
 ```
 >my_list <- c(1,2,3,4,9)
 >my_list
 
+```
+You can do maths with the list:
+```
+>1/my_list
+[1] 1.0000000 0.5000000 0.3333333 0.2500000 0.2000000 0.1111111
+
+or build complicated lists:
+```
+> y <- c(x,0,7,x)
+> y
 ```
 
 If commands are stored on an external file:
