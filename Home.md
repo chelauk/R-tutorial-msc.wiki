@@ -275,7 +275,22 @@ Merc 240D           24.4   4 146.7  62 3.69 3.190 20.00  1  0    4    2
 Merc 230            22.8   4 140.8  95 3.92 3.150 22.90  1  0    4    2
 Merc 280            19.2   6 167.6 123 3.92 3.440 18.30  1  0    4    4
 ```
+Many ways to get the same data
 
+```
+> mtcars[[9]] 
+ [1]  1 1 1 0 0 0 0 0 0 0 0 ...
+```
+another way
+```
+> mtcars[["am"]] 
+ [1]  1 1 1 0 0 0 0 0 0 0 0 ...
+```
+yet another way
+```
+> mtcars$am
+ [1]  1 1 1 0 0 0 0 0 0 0 0 ...
+```
 
 If commands are stored on an external file:
 ```
