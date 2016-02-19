@@ -106,4 +106,9 @@ eg.
 help(setwd)
 ?setwd
 ```
+Basic functions work very easily.  To add two numbers:
 
+```
+> 1+1
+[1] 2
+```
