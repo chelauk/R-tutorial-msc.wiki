@@ -331,4 +331,25 @@ info(header(vcf)):
 
 This function will create an object of class CollapsedVCF,  this is a complex extension of the other type of data types that we've already discussed.
 
+But we can obtain data frames from the CollapsedVCF object
 
+```
+> info(my_vcf)
+
+DataFrame with 19123 rows and 14 columns
+                 AC            AF        AN        DB        DP        DS      Dels      HRun HaplotypeScore        MQ       MQ0        QD        SB    VQSLOD
+      <IntegerList> <NumericList> <integer> <logical> <integer> <logical> <numeric> <integer>      <numeric> <numeric> <integer> <numeric> <numeric> <numeric>
+1                 2             1         2      TRUE         5     FALSE         0         2           0.48     99.00         0     16.70    -48.90   -2.3245
+2                 2             1         2      TRUE        87     FALSE         0         1           8.35     97.97         1     23.04   -547.28   -1.5231
+3                 1           0.5         2     FALSE       315     FALSE         0         2          15.11     91.05        15     16.61  -1533.02   -1.5473
+4                 2             1         2      TRUE       105     FALSE         0         1           1.59     92.52         4     37.44  -1152.13   -0.1185
+5                 2             1         2      TRUE       148     FALSE         0         1           1.30     84.04         5     38.23  -1972.80    0.0676
+```
+
+We can easily visualise things using ggplot2.  Remembering that R is an environment to run multiple packages
+```
+>library(ggplot2)
+vcf.info <- info(my_vcf)
+vcf.data <- data.frame(DP = vcf.info$DP, HaplotypeScore = vcf.info$HaplotypeScore, VQSLOD = vcf.info$VQSLOD)
+ggplot(vcf.info, aes(x = DP)) + geom_bar() + xlim(20,600)
+```
