@@ -366,4 +366,45 @@ ggplot(vcf.data, aes(x= VQSLOD, y = ..count.. )) + geom_histogram(fill = "red") 
 
 We need to locate the variants that are in the vcf file, Possible locations are ‘coding’, ‘intron’, ‘threeUTR’, ‘fiveUTR’, ‘intergenic’, ‘spliceSite’, or ‘promoter’. As well as this we need the gene info.
 
+```
+> raw_data_my_vcf <- rowRanges(my_vcf)
+> biocLite("TxDb.Hsapiens.UCSC.hg18.knownGene")
+> library(TxDb.Hsapiens.UCSC.hg18.knownGene)
+> txdb18 <- TxDb.Hsapiens.UCSC.hg18.knownGene
+> locations_my_vcf <- locateVariants(raw_data_my_vcf, txdb18, CodingVariants())
+
+GRanges object with 43009 ranges and 9 metadata columns:
+        seqnames                 ranges strand   | LOCATION  LOCSTART    LOCEND   QUERYID        TXID
+           <Rle>              <IRanges>  <Rle>   | <factor> <integer> <integer> <integer> <character>
+      1     chr1       [867694, 867694]      +   |   coding      1027      1027         1          28
+      2     chr1       [867694, 867694]      +   |   coding       616       616         1          29
+      3     chr1       [871490, 871490]      -   |   coding       229       229         2        3369
+      4     chr1       [871490, 871490]      -   |   coding      1234      1234         2        3370
+      5     chr1       [871490, 871490]      -   |   coding      1843      1843         2        3371
+    ...      ...                    ...    ... ...      ...       ...       ...       ...         ...
+  43005     chrX [153673308, 153673308]      -   |   coding       255       255     19122       64955
+  43006     chrX [153673308, 153673308]      -   |   coding       117       117     19122       64956
+  43007     chrX [153673308, 153673308]      -   |   coding       255       255     19122       64957
+  43008     chrX [154109941, 154109941]      +   |   coding       367       367     19123       63760
+  43009     chrX [154109941, 154109941]      +   |   coding       256       256     19123       63761
+                CDSID      GENEID       PRECEDEID        FOLLOWID
+        <IntegerList> <character> <CharacterList> <CharacterList>
+      1            16      148398                                
+      2            16      148398                                
+      3         11411       26155                                
+      4         11411       26155                                
+      5         11411       26155                                
+    ...           ...         ...             ...             ...
+  43005        217354        4354                                
+  43006        217354        4354                                
+  43007        217354        4354                                
+  43008        213654        7411                                
+  43009        213654        7411                                
+  -------
+  seqinfo: 23 sequences from an unspecified genome; no seqlengths
+> 
+
+```
+
+Creates a GRanges object (basically a framework designed for biological sequence data) and we can see those variants that are in which 
 
