@@ -123,4 +123,5 @@ you can store the result as a variable
 any variables in your environment can be shown:
 ```
 >ls()
+[1] "var"
 ```
