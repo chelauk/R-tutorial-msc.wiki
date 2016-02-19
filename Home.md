@@ -408,9 +408,16 @@ GRanges object with 43009 ranges and 9 metadata columns:
 
 Creates a GRanges object (basically a framework designed for biological sequence data) and we can see those variants that are in which 
 
-to filter those variants that fall in introns:
+We can filter those variants that fall into introns for example.
 
 ```
 locations_my_vcf[mcols(locations_my_vcf)$LOCATION == "intron"]
 ```
+
+Of course what we are interested in is the consequences of the changes
+
+```
+>biocLite(BSgenome.Hsapiens.UCSC.hg18)
+```
+
 
