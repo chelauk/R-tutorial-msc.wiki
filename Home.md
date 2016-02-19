@@ -300,7 +300,35 @@ Mazda RX4 Wag     21.0 110
 Datsun 710        22.8  93 
                    ............
 ```
-If commands are stored on an external file:
+This is the end of the whistle-stop tour of R, let us begin looking at some real data.  This vcf file is exonic variants from an individual NA12878 from the so called genome in a bottle.
 ```
->source("https://bioconductor.org/biocLite.R")
+>source("https://bioconductor.org/biocLite.R") # downloads a list of commands from this source.
+>biocLite("VariantAnnotation") # installs the variant annotation package.
+>library(VariantAnnoation) # starts the variant annotation package.
 ```
+
+### Using Variant Annotation
+
+Variant Annotation is a package which facilitates reading and manipulating the data contained in a vcf file
+
+```
+>my_vcf <- readVcf("NA12878", genome="hg18")
+>my_vcf
+class: CollapsedVCF 
+dim: 19123 1 
+rowRanges(vcf):
+  GRanges with 5 metadata columns: paramRangeID, REF, ALT, QUAL, FILTER
+info(vcf):
+  DataFrame with 14 columns: AC, AF, AN, DB, DP, DS, Dels, HRun, HaplotypeScore, MQ, MQ0, QD, SB, VQSLOD
+info(header(vcf)):
+                  Number Type    Description                                                                            
+   AC             .      Integer Allele count in genotypes, for each ALT allele, in the same order as listed            
+   AF             .      Float   Allele Frequency, for each ALT allele, in the same order as listed                     
+   AN             1      Integer Total number of alleles in called genotypes                                            
+   DB             0      Flag    dbSNP Membership...............
+
+```
+
+This function will create an object of class CollapsedVCF,  this is a complex extension of the other type of data types that we've already discussed.
+
+
