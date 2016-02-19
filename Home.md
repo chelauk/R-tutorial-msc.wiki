@@ -112,3 +112,15 @@ Basic functions work very easily.  To add two numbers:
 > 1+1
 [1] 2
 ```
+
+you can store the result as a variable
+
+```
+>var <- 1 + 1
+>var
+[2]
+```
+any variables in your environment can be shown:
+```
+>ls()
+```
