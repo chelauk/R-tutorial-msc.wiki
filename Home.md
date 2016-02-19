@@ -182,10 +182,22 @@ For example we can show how many fruit we have in a bowl like this:
  apples   pears  grapes oranges 
       1       7      20       4 
 ```
+There are many more things that can be done with lists but lets move to other data structures:
+create a list of 1500 numbers
+```
+> z <- seq(length=1500, start=1, by=1)
+> z
+```
+A matrix is a collection of data elements arranged in a two-dimensional rectangular layout. The following is an example of a matrix with 2 rows and 3 columns.
+
+    ![matrix](http://www.r-tutor.com/sites/default/files/images/r-matrix0x.png)
+
+
+
+
 If commands are stored on an external file:
 ```
 >source("https://bioconductor.org/biocLite.R")
 ```
-
 
 
