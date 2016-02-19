@@ -151,16 +151,17 @@ You can do maths with the list:
 [1] 1.0000000 0.5000000 0.3333333 0.2500000 0.2000000 0.1111111
 
 or build complicated lists:
+
 ```
-> y <- c(x,0,7,x)
+> y <- c(my_list,0,7,my_list)
 > y
+[1] 1 2 3 4 5 9 0 7 1 2 3 4 5 9
 ```
 
 If commands are stored on an external file:
 ```
 >source("https://bioconductor.org/biocLite.R")
 ```
-
 
 
 
