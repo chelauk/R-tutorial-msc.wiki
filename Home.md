@@ -362,3 +362,8 @@ We can have a look at VQSLOD. Which is the log odds ratio of being a true varian
 ggplot(vcf.data, aes(x= VQSLOD, y = ..count.. )) + geom_histogram(fill = "red") + xlim(-6,3)
 ```
 
+### Locating the variants
+
+We need to locate the variants that are in the vcf file, Possible locations are ‘coding’, ‘intron’, ‘threeUTR’, ‘fiveUTR’, ‘intergenic’, ‘spliceSite’, or ‘promoter’. As well as this we need the gene info.
+
+
