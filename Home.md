@@ -95,5 +95,5 @@ R is an environment for running software, particularly statistical packages and 
 So as we know R is an environment for analysis, particularly but not exclusively statistics.
 
 So if we start R up we have the cursor
-```
+```>
 ```
