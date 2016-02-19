@@ -1,4 +1,4 @@
-
+1. 1. 
 
 # Exploring and Annotating Variants using Bioconductor
 Chela James (Adapted from Francesco Lescai 2012)
@@ -138,8 +138,8 @@ variables/objects can be removed:
 
 R is about data analysis so here are the data structures.
 
-*1 is the simple variable representing a single object which we've already seen
-*2 is the vector (or list):
+* 1 is the simple variable representing a single object which we've already seen
+* 2 is the vector (or list):
 ```
 >my_list <- c(1,2,3,4,9)
 >my_list
