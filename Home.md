@@ -416,8 +416,18 @@ locations_my_vcf[mcols(locations_my_vcf)$LOCATION == "intron"]
 
 Of course what we are interested in is the consequences of the changes
 
+Possible values are ‘synonymous’, ‘nonsynonymous’, ‘frameshift’, ‘nonsense’ and ‘not translated’. Variant sequences are translated only when the codon sequence is a multiple of 3. The value will be ‘frameshift’ when a sequence is of incompatible length. ‘not translated’ is used when varAllele is missing or there is an ‘N’ in the sequence. ‘nonsense’ is used for premature stop codons.
+
 ```
->biocLite(BSgenome.Hsapiens.UCSC.hg18)
+> biocLite("BSgenome.Hsapiens.UCSC.hg18)
+> library("BSgenome.Hsapiens.UCSC.hg18")
+> genome <- BSgenome.Hsapiens.UCSC.hg18
+> consequences <- predictCoding(query = my_vcf, subject = txdb18, seqSource = genome)
+
 ```
 
+Some of the most deleterious changes are nonsense mutations so lets look for them:
 
+```
+>consequences[mcols(consequences)$CONSEQUENCE == "nonsense"]
+```
